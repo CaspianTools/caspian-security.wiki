@@ -11,6 +11,9 @@
 - [[Confidence Scoring]]
 - [[Caspianignore]]
 - [[SARIF Export]]
+- [[Security Score]]
+- [[Triage Mode]]
+- [[PR Scanning]]
 
 **Reference**
 - [[Rule Reference]]
