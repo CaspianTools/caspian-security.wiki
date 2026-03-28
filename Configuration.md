@@ -13,6 +13,7 @@ Open VS Code Settings (`Ctrl+,`) and search for **"Caspian Security"** to config
 | `caspianSecurity.severity` | string | `warning` | Minimum severity level to report (`error`, `warning`, `info`) |
 | `caspianSecurity.enabledLanguages` | array | All 8 | Languages to include in security checks |
 | `caspianSecurity.includeDependencyCheck` | boolean | `true` | Include dependency checks during workspace scans |
+| `caspianSecurity.autoVerify` | boolean | `true` | Automatically verify findings as resolved when they disappear from scan results |
 | `caspianSecurity.skipGeneratedFiles` | boolean | `true` | Skip scanning auto-generated and minified files |
 | `caspianSecurity.maxFileSize` | number | `500000` | Maximum file size in characters to scan (0 = no limit) |
 | `caspianSecurity.skipUnchangedFiles` | boolean | `true` | Skip re-scanning files that haven't changed since last scan |
