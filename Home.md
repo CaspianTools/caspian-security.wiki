@@ -25,6 +25,7 @@ Caspian Security detects vulnerabilities, insecure coding patterns, and security
 | Page | Description |
 |------|-------------|
 | **[[Getting Started]]** | Installation, first scan, scan modes |
+| **[[User Guide]]** | Complete reference — CLI, VS Code, AI agents, CI/CD, configuration |
 | **[[Terminal Usage]]** | The standalone `caspian` CLI — PowerShell / cmd / bash, exit codes, JSON |
 | **[[AI Agent Integration]]** | Run Caspian from Claude Code, Cursor, Antigravity, Claude Desktop, Cline |
 | **[[Configuration]]** | Settings, AI providers, category toggles |

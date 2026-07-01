@@ -4,6 +4,7 @@
 
 - [[Home]]
 - [[Getting Started]]
+- [[User Guide]]
 - [[Configuration]]
 
 **Run Anywhere**
