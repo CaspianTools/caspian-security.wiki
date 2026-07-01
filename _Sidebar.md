@@ -6,6 +6,10 @@
 - [[Getting Started]]
 - [[Configuration]]
 
+**Run Anywhere**
+- [[Terminal Usage]]
+- [[AI Agent Integration]]
+
 **Features**
 - [[AI Fixes]]
 - [[Confidence Scoring]]
