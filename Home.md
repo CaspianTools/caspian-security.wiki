@@ -2,7 +2,7 @@
 
 **Context-aware security analysis for Visual Studio Code — and a standalone `caspian` CLI you can run anywhere.**
 
-[![Version](https://img.shields.io/badge/version-10.6.0-blue)](https://github.com/Caspian-Explorer/caspian-security/releases/tag/v10.6.0) [![License](https://img.shields.io/badge/license-MIT-green)](https://github.com/Caspian-Explorer/caspian-security/blob/main/LICENSE) [![VS Code](https://img.shields.io/badge/VS%20Code-1.85%2B-blue)](https://marketplace.visualstudio.com/items?itemName=CaspianTools.caspian-security)
+[![Version](https://img.shields.io/badge/version-10.6.1-blue)](https://github.com/CaspianTools/caspian-security/releases/tag/v10.6.1) [![License](https://img.shields.io/badge/license-MIT-green)](https://github.com/Caspian-Explorer/caspian-security/blob/main/LICENSE) [![VS Code](https://img.shields.io/badge/VS%20Code-1.85%2B-blue)](https://marketplace.visualstudio.com/items?itemName=CaspianTools.caspian-security)
 
 ---
 

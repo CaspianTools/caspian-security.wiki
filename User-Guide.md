@@ -1,6 +1,6 @@
 # Caspian Security — User Guide
 
-**Version 10.6.0** · Context-aware security scanning for VS Code **and** a standalone `caspian` CLI you can run anywhere.
+**Version 10.6.1** · Context-aware security scanning for VS Code **and** a standalone `caspian` CLI you can run anywhere.
 
 Caspian Security detects vulnerabilities, insecure patterns, and security best-practice violations across **code and infrastructure** — 295+ rules over 14 categories, intra-file taint tracking, provider-prefix secret detection, and a git-history secret scanner. The same engine powers four surfaces:
 
@@ -45,7 +45,7 @@ Or search **"Caspian Security"** in the Extensions sidebar. Cursor/Windsurf/VSCo
 From a local `.vsix` file:
 
 ```
-code --install-extension caspian-security-10.6.0.vsix
+code --install-extension caspian-security-10.6.1.vsix
 ```
 
 ### Command line (npm)
@@ -64,7 +64,7 @@ caspian --version
 ### Verify the install
 
 ```bash
-caspian --version      # → 10.6.0
+caspian --version      # → 10.6.1
 caspian --help         # full command list
 ```
 
@@ -259,7 +259,7 @@ Suppress false positives, team-shared and version-controlled. See [Configuration
 
 ## 5. AI agent integration
 
-The headline of 10.6.0: any AI coding agent can run Caspian **with zero setup inside the target repo**. Caspian runs via `npx`, and it **never writes files into a project it doesn't own** — you paste a small piece of text wherever *you* choose. There are two routes.
+The headline of 10.6.1: any AI coding agent can run Caspian **with zero setup inside the target repo**. Caspian runs via `npx`, and it **never writes files into a project it doesn't own** — you paste a small piece of text wherever *you* choose. There are two routes.
 
 ### Route 1 — one line in the agent's rules (any agent with a shell)
 
@@ -341,7 +341,7 @@ Transport is stdio; no network port is opened; no telemetry; no persistent state
 ### GitHub Actions
 
 ```yaml
-- uses: Caspian-Explorer/caspian-security/.github/actions/scan@v10.6.0
+- uses: Caspian-Explorer/caspian-security/.github/actions/scan@v10.6.1
   with:
     path: .
     fail-on: error
