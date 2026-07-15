@@ -35,7 +35,7 @@ configuration in this repository.
 
 After you finish editing code in this project, run:
 
-    npx -y caspian-security caspian scan . --format json --fail-on error
+    npx -y caspian-security scan . --format json --fail-on error
 
 Then read the JSON output and act on it:
 - Fix every finding at "Error" severity, then re-run to confirm it is clear.
@@ -60,7 +60,7 @@ caspian mcp-config --client claude-code   # or claude-desktop | cursor | antigra
   "mcpServers": {
     "caspian-security": {
       "command": "npx",
-      "args": ["-y", "caspian-security", "caspian", "mcp"]
+      "args": ["-y", "caspian-security", "mcp"]
     }
   }
 }
@@ -68,7 +68,7 @@ caspian mcp-config --client claude-code   # or claude-desktop | cursor | antigra
 
 | Client | Where the config lives |
 |---|---|
-| **Claude Code** | `.mcp.json` at the project root, or `claude mcp add caspian-security -- npx -y caspian-security caspian mcp` |
+| **Claude Code** | `.mcp.json` at the project root, or `claude mcp add caspian-security -- npx -y caspian-security mcp` |
 | **Claude Desktop** | `%APPDATA%\Claude\claude_desktop_config.json` (Windows) / `~/Library/Application Support/Claude/claude_desktop_config.json` (macOS) |
 | **Cursor** | `~/.cursor/mcp.json` (global) or `.cursor/mcp.json` (project) |
 | **Antigravity** | Antigravity Settings → MCP / Plugins |

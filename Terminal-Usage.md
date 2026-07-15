@@ -8,7 +8,7 @@ Caspian Security is not just a VS Code extension — it's a standalone command-l
 
 ```bash
 # Zero install — runs the latest published version (any shell)
-npx -y caspian-security caspian scan .
+npx -y caspian-security scan .
 
 # Or install once, globally, and get the `caspian` command everywhere
 npm install -g caspian-security
